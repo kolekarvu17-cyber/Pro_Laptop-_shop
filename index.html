@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pro Laptop</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./style.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body class="bg-gray-100">
+
+  <!-- Header -->
+  <header class="fixed top-0 left-0 w-full bg-white shadow-md z-50">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="flex justify-between items-center h-20">
+
+        <!-- Logo -->
+        <div class="flex items-center space-x-2">
+          <i class="fas fa-Lap-top text-2xl text-red-600"></i>
+          <div>
+            <h1 class="text-2xl font-bold text-gray-800 leading-none">
+              Pro Laptop
+            </h1>
+          </div>
+        </div>
+
+        <!-- Desktop Menu -->
+        <nav class="hidden md:flex items-center space-x-8 font-semibold">
+          <a href="#" class="text-gray-700 hover:text-red-600 border-b-2 border-red-600 pb-1">
+            Home
+          </a>
+          <a href="#about" class="text-gray-700 hover:text-red-600 transition">
+            About Us
+          </a>
+          <a href="#services" class="text-gray-700 hover:text-red-600 transition">
+            Services
+          </a>
+          <a href="#whyus" class="text-gray-700 hover:text-red-600 transition">
+            Why Us
+          </a>
+          <a href="#contact" class="text-gray-700 hover:text-red-600 transition">
+            Contact
+          </a>
+        </nav>
+
+        <!-- Free Trial Button -->
+        <div class="hidden md:block">
+          <a href="tel:8468820846" class="bg-red-600 text-white px-6 py-2 rounded-md font-semibold hover:bg-red-700 transition">
+            +91 84688 20846
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <div class="md:hidden">
+          <button id="menu-btn" class="text-gray-800 text-2xl focus:outline-none">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+      <nav class="flex flex-col px-6 py-4 space-y-4 font-semibold">
+        <a href="#" class="text-gray-700 hover:text-red-600">Home</a>
+        <a href="#about" class="text-gray-700 hover:text-red-600">About Us</a>
+        <a href="#services" class="text-gray-700 hover:text-red-600">Services</a>
+        <a href="#whyus" class="text-gray-700 hover:text-red-600">Why Us</a>
+        <a href="#contact" class="text-gray-700 hover:text-red-600">Contact</a>
+        <a href="tel:8468820846" class="bg-red-600 text-white text-center px-6 py-2 rounded-md hover:bg-red-700">
+          84688 20846
+        </a>
+      </nav>
+    </div>
+
+  </header>
+
+  <!-- Content Spacer -->
+  <!-- Hero Section -->
+<section class="relative w-full h-screen bg-center bg-cover" 
+        style="background-image: url('./bg1.webp');">
+
+  <!-- Dark Overlay -->
+  <div class="absolute inset-0 bg-black bg-opacity-60"></div>
+
+  <!-- Content -->
+  <div class="relative z-10 flex items-center h-full">
+    <div class="max-w-7xl mx-auto px-6 text-white">
+
+      <!-- Heading -->
+      <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold leading-tight">
+        Fast & Reliable 
+        <span class="text-red-500">Lap-top re-pair at Your Doorstep</span> 
+         in PCMC & Pune.
+      </h1>
+        <h2 class="text-2xl font-bold text-white">GSTIN: 27AAHCV0787R1RG</h2>
+      <!-- Paragraph -->
+      <p class="mt-6 text-lg md:text-xl text-gray-200 max-w-2xl">
+        We provide reliable lap-top and Desktop services in PCMC & Pune.
+      </p>
+
+      <!-- Buttons -->
+      <div class="mt-8 flex flex-col sm:flex-row gap-4">
+
+        <!-- Primary Button -->
+        <a href="tel:8468820846" 
+           class="bg-red-500 hover:bg-red-600 text-white px-8 py-4 rounded-md font-semibold transition duration-500 text-center">
+          +91 84688 20846
+        </a>
+
+        <!-- Secondary Button -->
+        <a href="#services" 
+           class="border-2 border-white hover:bg-white hover:text-black text-white px-8 py-4 rounded-md font-semibold transition duration-500 text-center">
+          Services
+        </a>
+
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+<!-- Call button start-->
+<div id="callme">
+	<a href="tel:8468820846"><div id="callmeMain"></div></a>
+</div>
+  <!-- Call button End-->
+
+
+<!-- Services Section -->
+<section class="bg-white py-20" id="services">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Section Title -->
+    <div class="text-center mb-16">
+      <h2 class="text-4xl md:text-5xl font-extrabold text-gray-900 uppercase">
+        Our Services
+      </h2>
+      <p class="text-gray-500 mt-4">
+        Professional Lap-top solutions tailored for you
+      </p>
+    </div>
+
+    <!-- Cards Grid -->
+    <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+
+      <!-- Card -->
+      <div class="bg-gray-50 rounded-lg overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-500">
+        <img src="./s1.webp"
+             class="w-full h-64 object-cover" alt="Lap-top">
+        <div class="p-6 text-center">
+          <h3 class="text-xl font-bold text-gray-900 mb-4">Lap-top re-pair</h3>
+          <a href="tel:8468820846" class="bg-red-500 hover:bg-red-600 text-white px-6 py-2 rounded-md font-semibold transition">
+            Call +91 84688 20846
+          </a>
+        </div>
+      </div>
+
+      <!-- Card -->
+      <div class="bg-gray-50 rounded-lg overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-500">
+        <img src="./s2.webp"
+             class="w-full h-64 object-cover" alt="Screen">
+        <div class="p-6 text-center">
+          <h3 class="text-xl font-bold text-gray-900 mb-4">Screen</h3>
+          <a href="tel:8468820846" class="bg-red-500 hover:bg-red-600 text-white px-6 py-2 rounded-md font-semibold transition">
+            Call +91 84688 20846
+          </a>
+        </div>
+      </div>
+
+      <!-- Card -->
+      <div class="bg-gray-50 rounded-lg overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-500">
+        <img src="./s3.webp"
+             class="w-full h-64 object-cover" alt="battery">
+        <div class="p-6 text-center">
+          <h3 class="text-xl font-bold text-gray-900 mb-4">Battery</h3>
+          <a href="tel:8468820846" class="bg-red-500 hover:bg-red-600 text-white px-6 py-2 rounded-md font-semibold transition">
+            Call +91 84688 20846
+          </a>
+        </div>
+      </div>
+
+      <!-- Card -->
+      <div class="bg-gray-50 rounded-lg overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-500">
+        <img src="./s4.webp"
+             class="w-full h-64 object-cover" alt="Software">
+        <div class="p-6 text-center">
+          <h3 class="text-xl font-bold text-gray-900 mb-4">Software Installation</h3>
+          <a href="tel:8468820846" class="bg-red-500 hover:bg-red-600 text-white px-6 py-2 rounded-md font-semibold transition">
+            Call +91 84688 20846
+          </a>
+        </div>
+      </div>
+
+      <!-- Card -->
+      <div class="bg-gray-50 rounded-lg overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-500">
+        <img src="./s5.webp"
+             class="w-full h-64 object-cover" alt="ssd">
+        <div class="p-6 text-center">
+          <h3 class="text-xl font-bold text-gray-900 mb-4">SSD Upgrade</h3>
+          <a href="tel:8468820846" class="bg-red-500 hover:bg-red-600 text-white px-6 py-2 rounded-md font-semibold transition">
+            Call +91 84688 20846
+          </a>
+        </div>
+      </div>
+
+      <!-- Card -->
+      <div class="bg-gray-50 rounded-lg overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-500">
+        <img src="./s6.webp"
+             class="w-full h-64 object-cover" alt="Motherboard">
+        <div class="p-6 text-center">
+          <h3 class="text-xl font-bold text-gray-900 mb-4">Motherboard</h3>
+          <a href="tel:8468820846" class="bg-red-500 hover:bg-red-600 text-white px-6 py-2 rounded-md font-semibold transition">
+            Call +91 84688 20846
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- About Section -->
+<section class="bg-gray-100 py-20" id="about">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-16">
+      <h2 class="text-4xl md:text-5xl font-extrabold text-gray-900">
+        About <span class="text-red-500">Pro Laptop</span>
+      </h2>
+      <p class="text-gray-500 mt-4 max-w-2xl mx-auto">
+         lap-top re-pair service in PCMC & Pune with fast, reliablee doorstep solutions.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+
+      <!-- LEFT CONTENT -->
+      <div>
+        <p class="text-gray-600 text-lg leading-relaxed mb-6">
+          Pro Laptop is a PCMC & Pune-based independent lap-top and desktop re-pair 
+          service providing doorstep solutions in PCMC & Pune and nearby areas. 
+          We specialize in hardware re-pair, chip-level servicing, SSD upgrades, 
+          and software installation.
+        </p>
+
+        <!-- Info Cards -->
+        <div class="space-y-4">
+
+          <div class="flex items-center bg-white p-4 rounded-lg shadow-sm border-l-4 border-red-500">
+            <i class="fas fa-building text-red-500 text-xl mr-4"></i>
+            <p class="text-gray-700"><strong>Business Name:</strong> Pro Laptop</p>
+          </div>
+
+          <div class="flex items-center bg-white p-4 rounded-lg shadow-sm border-l-4 border-red-500">
+            <i class="fas fa-location-dot text-red-500 text-xl mr-4"></i>
+            <p class="text-gray-700"><strong>Location:</strong> Shop No: 0214 Water's Square Mall, Dp Road, Vishal Nagar, Pimple Nilakh, 411027 Pimpri Chinchwad, Pune</p>
+          </div>
+          
+          <div class="flex items-center bg-white p-4 rounded-lg shadow-sm border-l-4 border-red-500">
+            <i class="fas fa-file-invoice text-red-500 text-xl mr-4"></i>
+            <p class="text-gray-700"><strong>GSTIN:</strong> 27AAHCV0597R1RG</p>
+          </div>
+
+          <div class="flex items-center bg-white p-4 rounded-lg shadow-sm border-l-4 border-red-500">
+            <i class="fas fa-clock text-red-500 text-xl mr-4"></i>
+            <p class="text-gray-700"><strong>Working Hours:</strong> 9 AM – 9 PM</p>
+          </div>
+
+        </div>
+
+        <!-- CTA -->
+        <a href="tel:8468820846" 
+           class="inline-block mt-8 bg-red-500 hover:bg-red-600 text-white px-8 py-3 rounded-md font-semibold transition">
+          Call Now
+        </a>
+      </div>
+
+      <!-- RIGHT SIDE (IMAGE / VISUAL) -->
+      <div class="relative">
+        <img src="./abt.jfif" alt="lap-top re-pair"
+             class="rounded-xl shadow-lg w-full object-cover">
+
+        <!-- Floating Badge -->
+        <div class="absolute -bottom-6 -left-6 bg-red-500 text-white px-6 py-4 rounded-lg shadow-lg">
+          <p class="text-2xl font-bold">5+ Years</p>
+          <p class="text-sm">Experience</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- Stats Section -->
+<section class="bg-gray-100 py-20" id="whyus">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Section Heading -->
+    <div class="text-center mb-16">
+      <h2 class="text-4xl md:text-5xl font-extrabold text-gray-900 uppercase">
+        Our Achievements
+      </h2>
+
+    </div>
+
+    <!-- Stats Grid -->
+    <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4 text-center">
+
+      <!-- Stat -->
+      <div class="bg-white p-10 rounded-lg shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-500">
+        <h3 class="text-4xl md:text-5xl font-extrabold text-red-500">
+          1200+
+        </h3>
+        <p class="text-gray-600 mt-3 font-medium">
+          Lap-tops re-paired
+        </p>
+      </div>
+
+      <div class="bg-white p-10 rounded-lg shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-500">
+        <h3 class="text-4xl md:text-5xl font-extrabold text-red-500">
+          850+
+        </h3>
+        <p class="text-gray-600 mt-3 font-medium">
+          Screen Re-placements
+        </p>
+      </div>
+
+      <div class="bg-white p-10 rounded-lg shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-500">
+        <h3 class="text-4xl md:text-5xl font-extrabold text-red-500">
+          500+
+        </h3>
+        <p class="text-gray-600 mt-3 font-medium">
+          SSD Upgrades
+        </p>
+      </div>
+
+      <div class="bg-white p-10 rounded-lg shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-500">
+        <h3 class="text-4xl md:text-5xl font-extrabold text-red-500">
+          98%
+        </h3>
+        <p class="text-gray-600 mt-3 font-medium">
+          Happy Customers
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section class="bg-white py-20" id="contact">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Section Heading -->
+    <div class="text-center mb-16">
+      <h2 class="text-4xl md:text-5xl font-extrabold text-gray-900 uppercase">
+        Contact Us
+      </h2>
+      
+    </div>
+
+    <!-- Contact Cards -->
+    <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+
+      <!-- Phone -->
+      <div class="bg-white p-10 rounded-lg shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-500 text-center">
+        <div class="bg-red-500 text-white w-16 h-16 flex items-center justify-center rounded-full mx-auto mb-6">
+          <i class="fas fa-phone text-2xl "></i>
+        </div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2">Call Us</h3>
+        <p class="text-gray-600">+91 84688 20846</p>
+      </div>
+
+      <!-- Email -->
+      <div class="bg-white p-10 rounded-lg shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-500 text-center">
+        <div class="bg-red-500 text-white w-16 h-16 flex items-center justify-center rounded-full mx-auto mb-6">
+          <i class="fas fa-envelope text-2xl"></i>
+        </div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2">Email Us</h3>
+        <p class="text-gray-600">prolaptopservicecenter2022@gmail.com</p>
+      </div>
+
+      <!-- Address -->
+      <div class="bg-white p-10 rounded-lg shadow-md hover:shadow-xl hover:-translate-y-2 transition duration-500 text-center">
+        <div class="bg-red-500 text-white w-16 h-16 flex items-center justify-center rounded-full mx-auto mb-6">
+          <i class="fas fa-location-dot text-2xl"></i>
+        </div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2">Visit Us</h3>
+        <p class="text-gray-600">
+           Shop No: 0214 Water's Square Mall, Dp Road, Vishal Nagar, Pimple Nilakh, 411027 Pimpri Chinchwad, Pune
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- Disclaimer Section -->
+<section class="bg-gray-50 py-16 border-t">
+  <div class="max-w-5xl mx-auto px-6">
+
+    <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-6">
+      Disclaimer
+    </h2>
+
+    <div class="space-y-6 text-gray-600 leading-relaxed">
+
+      <p>
+        The information provided on this website is for general informational 
+        purposes only. <span class="font-semibold text-gray-800">Pro Laptop</span> 
+        makes no guarantees regarding the results of services or re-pair outcomes.
+      </p>
+
+      <p>
+        While we strive to provide accurate and up-to-date information, actual 
+        re-pair results may vary depending on the device’s condition, age, internal 
+        components, and other unforeseen technical factors.
+      </p>
+
+      <p>
+        Customers are strongly advised to back up all important data before 
+        submitting any device for re-pair. 
+        <span class="font-semibold text-gray-800">
+          Pro Laptop shall not be held responsible for data loss under any circumstances.
+        </span>
+      </p>
+
+    </div>
+
+  </div>
+</section>
+<!-- Footer Section -->
+<footer class="bg-white border-t pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Footer Grid -->
+    <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+
+      <!-- Brand Info -->
+      <div>
+        <h2 class="text-2xl font-extrabold text-gray-900 mb-4">
+          <span class="text-red-500">Pro Laptop</span>
+        </h2>
+        <p class="text-gray-600 mb-6">
+          Professional Lap-top re-pair and upgrade services 
+          you can trust for speed, quality, and reliability.
+        </p>
+
+        <!-- Social Icons -->
+        <div class="flex space-x-4">
+          <a href="#" class="text-gray-600 hover:text-red-500 transition">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="#" class="text-gray-600 hover:text-red-500 transition">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="#" class="text-gray-600 hover:text-red-500 transition">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="#" class="text-gray-600 hover:text-red-500 transition">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h3 class="text-lg font-bold text-gray-900 mb-4">Quick Links</h3>
+        <ul class="space-y-3 text-gray-600">
+          <li><a href="#" class="hover:text-red-500 transition">Home</a></li>
+          <li><a href="#" class="hover:text-red-500 transition">About</a></li>
+          <li><a href="#" class="hover:text-red-500 transition">Services</a></li>
+          <li><a href="#" class="hover:text-red-500 transition">Contact</a></li>
+          <li><a href="./privacy-policy.html" class="hover:text-red-500 transition">Privacy Policy</a></li>
+          <li><a href="./terms-and-conditions.html" class="hover:text-red-500 transition">Terms & Conditions</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div>
+        <h3 class="text-lg font-bold text-gray-900 mb-4">Services</h3>
+        <ul class="space-y-3 text-gray-600">
+          <li><a href="#" class="hover:text-red-500 transition">Lap-top re-pair</a></li>
+          <li><a href="#" class="hover:text-red-500 transition">Screen </a></li>
+          <li><a href="#" class="hover:text-red-500 transition">Battery </a></li>
+          <li><a href="#" class="hover:text-red-500 transition">SSD Upgrade</a></li>
+          <li><a href="#" class="hover:text-red-500 transition">Keyboard</a></li>
+          <li><a href="#" class="hover:text-red-500 transition">Software Upgrade</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div>
+        <h3 class="text-lg font-bold text-gray-900 mb-4">Contact Info</h3>
+
+        <div class="space-y-4 text-gray-600">
+
+          <div class="flex items-center space-x-3">
+            <i class="fas fa-phone text-red-500"></i>
+            <span>+91 84688 20846</span>
+          </div>
+
+          <div class="flex items-center space-x-3">
+            <i class="fas fa-envelope text-red-500"></i>
+            <span>prolaptopservicecenter2022@gmail.com</span>
+          </div>
+
+          <div class="flex items-center space-x-3">
+            <i class="fas fa-location-dot text-red-500"></i>
+            <span>Shop No: 0214 Water's Square Mall, Dp Road, Vishal Nagar, Pimple Nilakh, 411027 Pimpri Chinchwad, Pune</span>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="border-t mt-12 pt-6 text-center text-gray-500 text-sm">
+      © 2026 Pro Laptop. All Rights Reserved.
+    </div>
+
+  </div>
+</footer>
+  <!-- JS File -->
+  <script src="./script.js"></script>
+
+</body>
+</html>
